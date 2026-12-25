@@ -122,7 +122,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #ffe0a1;outline-offset:3p
 window.MENTORIA_CONFIG = {
   supabaseUrl: 'https://piagfpnjiwpngbikkkfp.supabase.co',     // Ex.: https://SEU-PROJETO.supabase.co
   publishableKey: 'sb_publishable_G7GV4Yox1KkbjZtjnYxFAQ_kzo9V05a',
-  oauthRedirectUrl: 'https://onsitelimavirtual.github.io/Mentoria-Extraordinaria/',  // Supabase publishable key (sb_publishable_...), não secret key!
+  oauthRedirectUrl: window.location.origin + window.location.pathname,  // Supabase publishable key (sb_publishable_...), não secret key!
   // Licença única da Mentoria Extraordinária: 6 meses (180 dias).
   // Preço de piloto definido por Nailson em 25/12/2026: R$ 147,00 à vista no checkout Kiwify. Atualizar aqui e no cartão do plano se o checkout mudar.
   plans: [
